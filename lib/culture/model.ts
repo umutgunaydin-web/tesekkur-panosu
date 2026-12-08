@@ -32,7 +32,7 @@ export const SLIDE_LIMITS = {
 } as const;
 
 /** İK'nın açık sorularına verilen varsayılanlar; değişirse yalnız burası değişir. */
-export const SLIDE_DURATION_MS = 25_000;
+export const SLIDE_DURATION_MS = 15_000;
 export const DEFAULT_PUBLISH_DAYS = 7;
 
 export type SlideStatus = "draft" | "published";
